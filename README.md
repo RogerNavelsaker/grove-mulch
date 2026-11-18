@@ -24,6 +24,8 @@ npx @os-eco/mulch-cli --help
 
 ### Development
 
+
+In this workspace, enter the shared Home environment with `devenv shell` before running the development commands.
 ```bash
 git clone https://github.com/jayminwest/mulch
 cd mulch
