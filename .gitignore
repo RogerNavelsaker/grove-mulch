@@ -4,3 +4,4 @@ node_modules/
 *.log
 bun.lockb
 .devenv/
+.direnv/
